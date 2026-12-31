@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Someone Special ✨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Layer -->
+  <div class="ambient-glow" id="ambientGlow"></div>
+  <canvas id="hearts-canvas"></canvas>
+
+  <!-- Music Player Toggle -->
+  <div class="music-disc" id="musicDisc" title="Play/Pause Music">🎵</div>
+  <audio id="bgMusic" src="song.mp3" loop preload="auto"></audio>
+
+  <!-- Step 1: Welcome Screen -->
+  <div id="welcome-screen">
+    <div class="welcome-title">Welcome to Your Birthday!</div>
+    <p class="welcome-sub">
+      हम आपका बर्थडे केक काटने के लिए बिल्कुल तैयार हैं...<br />
+      आइए इस दिन को थोड़ा और खास बनाएं ✨
+    </p>
+    <button class="tap-btn" id="startBtn">Please Tap the Screen 🎂</button>
+  </div>
+
+  <!-- Step 2: Main Experience Container -->
+  <div class="container">
+    <h1 class="top-heading" id="topHeading">Happy Birthday Someone Special 💖</h1>
+    <p class="instruction" id="instructionText">सबसे पहले केक पर लगी मोमबत्तियां जलाते हैं ✨</p>
+
+    <!-- 3D Auto-Sliding Gallery (Touch & Hold to Pause) -->
+    <div class="slider-wrapper" id="sliderWrapper">
+      <div class="slider-back-glow"></div>
+      <div class="slider-track" id="sliderTrack">
+        <!-- Set 1 -->
+        <div class="slide-card">
+          <img src="photo1.jpeg" alt="Memory 1" onerror="this.src='https://via.placeholder.com/160x160/6e3225/ffe8a3?text=Photo+1';" />
+          <div class="slide-caption">Sweet Memory ❤️</div>
+        </div>
+        <div class="slide-card">
+          <img src="photo2.jpeg" alt="Memory 2" onerror="this.src='https://via.placeholder.com/160x160/52241a/ffe8a3?text=Photo+2';" />
+          <div class="slide-caption">Always Together ✨</div>
+        </div>
+        <div class="slide-card">
+          <img src="photo3.jpeg" alt="Memory 3" onerror="this.src='https://via.placeholder.com/160x160/6e3225/ffe8a3?text=Photo+3';" />
+          <div class="slide-caption">My Favorite Smile 💖</div>
+        </div>
+        <div class="slide-card">
+          <img src="photo4.jpeg" alt="Memory 4" onerror="this.src='https://via.placeholder.com/160x160/52241a/ffe8a3?text=Photo+4';" />
+          <div class="slide-caption">Pure Happiness 🌸</div>
+        </div>
+        <div class="slide-card">
+          <img src="photo5.jpeg" alt="Memory 5" onerror="this.src='https://via.placeholder.com/160x160/6e3225/ffe8a3?text=Photo+5';" />
+          <div class="slide-caption">You &amp; Me Forever 💕</div>
+        </div>
+        <!-- Set 2 for Infinite Loop -->
+        <div class="slide-card">
+          <img src="photo1.jpeg" alt="Memory 1" />
+          <div class="slide-caption">Sweet Memory ❤️</div>
+        </div>
+        <div class="slide-card">
+          <img src="photo2.jpeg" alt="Memory 2" />
+          <div class="slide-caption">Always Together ✨</div>
+        </div>
+        <div class="slide-card">
+          <img src="photo3.jpeg" alt="Memory 3" />
+          <div class="slide-caption">My Favorite Smile 💖</div>
+        </div>
+        <div class="slide-card">
+          <img src="photo4.jpeg" alt="Memory 4" />
+          <div class="slide-caption">Pure Happiness 🌸</div>
+        </div>
+        <div class="slide-card">
+          <img src="photo5.jpeg" alt="Memory 5" />
+          <div class="slide-caption">You &amp; Me Forever 💕</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Realistic 3D Cake Stage -->
+    <div class="cake-stage" id="cakeStage">
+      <div class="knife" id="knife">🔪</div>
+
+      <div class="candles" id="candles">
+        <div class="candle">
+          <div class="wick"></div>
+          <div class="flame"></div>
+          <div class="smoke"></div>
+        </div>
+        <div class="candle">
+          <div class="wick"></div>
+          <div class="flame"></div>
+          <div class="smoke"></div>
+        </div>
+        <div class="candle">
+          <div class="wick"></div>
+          <div class="flame"></div>
+          <div class="smoke"></div>
+        </div>
+      </div>
+
+      <div class="cake-halves" id="cakeHalves">
+        <div class="cake-piece piece-left">
+          <div class="cake-top-cream"></div>
+          <div class="drips"></div>
+          <div class="cream-layer"></div>
+          <div class="base-dots"></div>
+          <div class="piece-label">You</div>
+        </div>
+        <div class="cake-piece piece-right">
+          <div class="cake-top-cream"></div>
+          <div class="drips"></div>
+          <div class="cream-layer"></div>
+          <div class="base-dots"></div>
+          <div class="piece-label">Me</div>
+        </div>
+      </div>
+
+      <div class="plate-rim"></div>
+      <div class="plate"></div>
+    </div>
+
+    <!-- Action Buttons -->
+    <button class="action-btn" id="lightBtn">मोमबत्ती जलाएं 🔥</button>
+    <button class="action-btn hidden" id="cutBtn">अब केक काटें 🔪</button>
+
+    <!-- Glowing Final Message Box -->
+    <div class="message-box" id="messageBox">
+      <h3>Happy Birthday Once Again!</h3>
+      <p>
+        आज का दिन मेरे लिए भी उतना ही खास है जितना आपके लिए है। मैंने यह छोटा सा सरप्राइज़ खास आपके चेहरे पर मुस्कान लाने के लिए बनाया है।<br /><br />
+        जिंदगी में हमेशा ऐसे ही खुश रहो, आपके हर सपने पूरे हों और हम दोनों की यादें ऐसे ही खूबसूरत बनी रहें। मैं हमेशा आपके साथ हूं—हर खुशी और हर पल में।<br /><br />
+        <strong>Made with lots of love, just for You! ❤️</strong>
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
